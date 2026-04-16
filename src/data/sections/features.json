@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "icon": "/img/iconos/ascensor.png",
+        "title":"Ascensor"
+        
+    },
+    {
+        "id": 2,
+        "icon": "/img/iconos/climatizacion.png",
+        "title":"Climatizacion"
+    
+    },
+    {
+        "id": 3,
+        "icon": "/img/iconos/seguridad.png",
+        "title":"Seguridad"
+       
+    },
+    {
+        "id": 4,
+        "icon": "/img/iconos/heladera.png",
+        "title":"Heladera"
+       
+    },
+    {
+        "id": 5,
+        "icon": "/img/iconos/wifi.png",
+        "title":"WiFi"
+       
+    },
+    {
+        "id": 6,
+        "icon": "/img/iconos/garage.png",
+        "title":"Garage"
+       
+    },
+    {
+        "id": 7,
+        "icon": "/img/iconos/piscina.png",
+        "title":"Piscina"
+       
+    },
+    {
+        "id": 8,
+        "icon": "/img/iconos/utencillos.png",
+        "title":"Utencillos de cocina"
+       
+    }
+]

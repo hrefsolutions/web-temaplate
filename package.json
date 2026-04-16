@@ -1,0 +1,54 @@
+{
+  "name": "web-template-hospedajes",
+  "private": true,
+  "version": "1.0.3",
+  "description": "web-template-hospedajes",
+  "author": "HREF Digital Solutions",
+  "license": "MIT",
+  "homepage": "https://www.href.com.ar",
+  "keywords": [
+    "typescript",
+    "nestjs"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "export": "next build && next export",
+    "start": "next start",
+    "lint": "eslint --ignore-path .gitignore . --ext .jsx",
+    "lint:fix": "npm run lint -- --fix"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.2.3",
+    "array-move": "^4.0.0",
+    "axios": "^0.25.0",
+    "firebase": "^10.11.0",
+    "formik": "^2.2.9",
+    "leaflet": "^1.9.4",
+    "moment": "^2.30.1",
+    "next": "12.0.4",
+    "react": "17.0.2",
+    "react-bootstrap": "^2.10.2",
+    "react-dom": "17.0.2",
+    "react-firebase-hooks": "^5.1.1",
+    "react-leaflet": "^3.2.0",
+    "react-loader-spinner": "^6.1.6",
+    "react-redux": "^8.1.3",
+    "react-sortable-hoc": "^2.0.0",
+    "react-super-responsive-table": "^5.2.3",
+    "sass": "^1.45.0",
+    "sweetalert2": "^11.10.8",
+    "swiper": "^7.3.0",
+    "yup": "^1.4.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-next": "12.0.5",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-prettier": "^5.1.3",
+    "eslint-plugin-simple-import-sort": "^12.0.0",
+    "eslint-plugin-unicorn": "^51.0.1",
+    "prettier": "^3.2.5"
+  }
+}

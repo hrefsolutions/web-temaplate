@@ -1,0 +1,21 @@
+# Dependency directories
+/node_modules
+jspm_packages/
+
+# Next.js build output
+/.next/
+
+# dotenv environment variables file
+.env
+.envProduction
+
+/out
+out.zip
+
+package-lock.json
+
+#husky and github workflows
+.husky/
+.github/
+
+.idea/
