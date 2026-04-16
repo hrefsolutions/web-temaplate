@@ -16,6 +16,7 @@ module.exports = {
     NEXT_APP_storageBucket: process.env.NEXT_APP_storageBucket,
     NEXT_APP_messagingSenderId: process.env.NEXT_APP_messagingSenderId,
     NEXT_APP_appId: process.env.NEXT_APP_appId,
+    NEXT_APP_measurementId: process.env.NEXT_APP_measurementId,
   },
   trailingSlash: true,
   devIndicators: {
